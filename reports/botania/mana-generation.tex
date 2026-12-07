@@ -36,9 +36,22 @@ like End Crystals or Creeper Statues won't work.
 
 \subsubsection{Fuel}
 Entropynniums can only eat Primed TNT entities and produce 6500 mana for
-each. Importantly, the fuel is \it{not} TNT, it's Primed TNT entities. This
-means TNT dupers can be used to fuel the entropynnium at no cost.
-.
+each. Importantly, the fuel is \it{not} just TNT, it's Primed TNT entities. This
+means TNT dupers can be used to fuel the Entropynnium at no cost. Even without
+TNT duping, legitemately obtaining enough TNT to fuel the Entropynnium should be
+easy enough in most modpacks.
+
+\subsection{Rosa Arcana}
+The Rosa Arcana eats experience to produce mana. It can either drain experience
+from the Player or eat Experience Orbs in-world at a slight efficiency loss.
+
+\subsection{Fuel}
+Every tick the Rosa Arcana attempts to drain 1 experience from a nearby Player
+and produces 50 mana for it. Otherwise it eats 1 nearby Experience Orb and
+produces 35 mana per experience point in it. The Rosa Arcana caps it's internal
+buffer by not working when above it's max mana. This means it goes past it's max
+mana when fed large enough Experience Orbs.
+
 \section{Spreaders}
 Spreaders are arguably the most important part of mana generation. They're the
 only method of getting mana out of flowers and are generally the bottleneck for

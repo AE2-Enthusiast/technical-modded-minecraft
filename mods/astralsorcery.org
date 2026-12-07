@@ -6,6 +6,8 @@
    - has a 1 in 300 chance every tick to
      - increase in size, or
      - spawn a gem cluster
+ - When increasing in size,
+   - If it's max size, has a 1 in 6 chance to split
 * Liquid Starlight
  - Creates ice when touching fluid colder or equal to water
  - Creates sand when touching fluid otherwise
@@ -31,7 +33,60 @@
    | Attunement    |          300 |      1400 |
    | Constellation |          500 |      3200 |
    | Trait         |          700 |      7500 |
-   
+
+** Light Well
+ - 
+| Catalyst                  | Fluid     | Production | Shatter |    Color |
+|---------------------------+-----------+------------+---------+----------|
+| Aquamarine                | Starlight |         .4 |      12 | 0x0088DD |
+| Resonating Gem            | Starlight |         .6 |      18 | 0x0088DD |
+| Attuned Celestial Crystal | Starlight |        1.0 |     100 |          |
+| Celestial Crystal         | Starlight |         .9 |      50 |          |
+| Attuned Rock Crystal      | Starlight |         .8 |      70 |          |
+| Rock Crystal              | Starlight |         .7 |      30 |          |
+| Ice                       | Water     |          1 |      15 | 0x5369FF |
+| Packed Ice                | Water     |          1 |      15 | 0x5369FF |
+| Snow                      | Water     |        1.5 |      15 | 0x5369FF |
+| Magma Block               | Lava      |         .7 |      20 | 0xFF350C |
+| Netherrack                | Lava      |         .5 |      .1 | 0xFF340C |
+
+* Starlight
+** Crystal Calculations
+ - These are all in a single file, meaning hasn't been checked but I assume they
+   mean what they're called
+ - Collection Amount
+   - \(.6\frac{s}{100} * \frac{c}{100}\)
+ - Throughput Modifier
+   - \(\sqrt{\frac{p}{100}}\)
+ - Max Ritual Reduction (minimum of 1)
+   - \(2\sqrt{\frac{p}{100}} + 2\frac{c}{100}\)
+ - Channeling Capacity
+   - \(\lfloor \sqrt{\frac{p}{100}} * 20 \rfloor\)
+ - Fracture Modifier
+ | Constellation | Modifier |
+ |---------------+----------|
+ | Aevitas       |    0.001 |
+ | Discidia      |    0.005 |
+ | Evorsio       |    0.001 |
+ | Armara        |    0.001 |
+ | Vicio         |    0.001 |
+ | Lucerna       |    0.007 |
+ | Bootes        |      0.1 |
+ | Mineralis     |    0.007 |
+ | Octans        |      0.1 |
+ | Pelotrio      |        4 |
+ | Horologium    |   0.0007 |
+ | Fornax        |    0.009 |
+
+     
+** Crystal Properties
+| Stat                            | Rock | Celestial |
+|---------------------------------+------+-----------|
+| Size                            |  400 |       900 |
+| Purity                          |  100 |       100 |
+| Collective Capability (Cutting) |  100 |       100 |
+| Fractured                       |  100 |       100 |
+
 * Perks
 ** Root Perks
 *** Armara

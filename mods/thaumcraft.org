@@ -1,11 +1,19 @@
 #+STARTUP: latexpreview
 * Entities
 ** Flux Rift
+ - Size is stored as an integer
  - Max size from natural growth is 100
  - But size when spawned from too much flux is \(\sqrt{flux * 3}\)
  - When collapsed via a causaulity collapser, a rift drops
    - \(\frac{\sqrt{size}}{100}\) Primordial Pearls
    - \(\sqrt{size}\) Void Seeds
+
+* Mechanics
+** Aura
+*** Flux
+ - Max flux is 32,766
+*** Vis
+ - Max vis is 32,768
 * Tile Entities
 ** Essentia Smeltery
  - Alumentum multiplies time between slurry processings by 0.8x

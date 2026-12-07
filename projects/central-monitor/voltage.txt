@@ -1,0 +1,15 @@
+{calc round {calc {calc ln {calc {voltage} / {amperage}} / {calc ln 4}}}}
+
+{calc {calc 0.0 + {energy}} / {energyCapacity}}%
+{rect {calc {calc 0.0 + {energy}} / {energyCapacity}} .1 1 .2 16777215}
+{rect 0 .1 {calc {calc 0.0 + {energy}} / {energyCapacity}} .2 65280}
+
+16777215
+
+{eval {repeat 8 "{rect {calc .125 * {data get 1 1}} 1 {calc .125 * {calc 1 + {data get 1 1}}} {data get 2 {data get 1 1}} 16777215} {data set 1 1 {calc {calc 1 + {data get 1 1}} % 8}}"}}
+{data set 1 0 {calc {calc 1 + {data get 1 0}} % 8}}
+{data set 2 {data get 1 0} {calc 1 - {calc {calc 0.0 + {energy}} / {energyCapacity}}}}
+
+{calc round {calc 100 * {calc {calc 0.0 + {energy}} / {energyCapacity}}}}%
+{rect 0 .1 {calc {calc 0.0 + {energy}} / {energyCapacity}} .1 65280}
+{rect {calc .125 * {data get 1 1}} {data get 2 {data get 1 1}} {calc .125 * {calc 1 + {data get 1 1}}} {data get 2 {data get 1 1}} 16777215} {data set 1 1 {calc {calc 1 + {data get 1 1}} % 8}}

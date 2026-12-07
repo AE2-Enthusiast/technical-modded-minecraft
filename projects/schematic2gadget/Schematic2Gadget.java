@@ -16,7 +16,7 @@ import net.minecraft.util.math.BlockPos;
 
 public class Schematic2Gadget {
     private static boolean isDone = false;
-    private static final int BLOCKS_PER_SEGMENT = 10923;
+    private static final int BLOCKS_PER_SEGMENT = 8256;
     public static final int SECTION_SIZE = 128;
     public static final int MAP_SIZE = 128;
     
